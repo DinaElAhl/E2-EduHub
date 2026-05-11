@@ -1,0 +1,271 @@
+// Glossary of essential Quran concepts. Each entry is age-tagged so the Home
+// screen / Concepts screen shows the right depth for the selected age level.
+
+export const CONCEPTS = [
+  {
+    id: 'meccan',
+    icon: '🕌',
+    title: 'Meccan Surahs',
+    arabic: 'السور المكية',
+    tag: '86 Surahs',
+    points: {
+      elementary: [
+        'Surahs revealed in Makkah, the Prophet’s home city.',
+        'Often shorter and easy to remember.',
+        'Talk about Allah, the Hereafter, and stories of prophets.',
+      ],
+      middle: [
+        'Revealed in Makkah before the Hijrah (migration to Madinah).',
+        'Focus on Tawheed (oneness of Allah), the soul, the Hereafter.',
+        'Shorter, rhythmic verses that speak to the heart.',
+        'Build faith from the ground up — the foundation.',
+      ],
+      high: [
+        'Revealed over 13 years in Makkah before the migration.',
+        'Focus on Tawheed, the soul, the Hereafter, and stories of prophets.',
+        'Shorter, rhythmic, powerful verses that speak directly to the heart.',
+        'Build faith from the ground up — the foundation before the structure.',
+        'There are 86 Meccan Surahs out of 114.',
+      ],
+      adult: [
+        'Revealed over 13 years in Makkah before the migration.',
+        'Focus on Tawheed, the soul, the Hereafter, and prophetic stories.',
+        'Shorter, rhythmic verses; build faith from the ground up.',
+        'There are 86 Meccan Surahs out of 114.',
+        'Often open with oaths or rhetorical questions; emphasize aqidah.',
+      ],
+    },
+  },
+  {
+    id: 'medinan',
+    icon: '🕍',
+    title: 'Medinan Surahs',
+    arabic: 'السور المدنية',
+    tag: '28 Surahs',
+    points: {
+      elementary: [
+        'Surahs revealed in Madinah after the Prophet moved there.',
+        'Often longer than Meccan Surahs.',
+        'Teach how Muslims should live together as a community.',
+      ],
+      middle: [
+        'Revealed in Madinah over 10 years after the Hijrah.',
+        'Focus on laws, family, community, relations with others.',
+        'Longer verses with detailed guidance.',
+        'Build a way of life upon the faith of Makkah.',
+      ],
+      high: [
+        'Revealed in Madinah over 10 years after the Hijrah.',
+        'Focus on laws, social ethics, family, and relations with others.',
+        'Longer verses with detailed guidance for a just society.',
+        'Build a way of life upon the faith already established.',
+        'There are 28 Medinan Surahs out of 114.',
+      ],
+      adult: [
+        'Revealed in Madinah over 10 years after the Hijrah.',
+        'Focus on laws, social ethics, family, and inter-faith relations.',
+        'Longer verses with detailed legislative guidance.',
+        'There are 28 Medinan Surahs out of 114.',
+        'Often address the believers directly with Yā ayyuha alladhīna āmanū.',
+      ],
+    },
+  },
+  {
+    id: 'juz',
+    icon: '📖',
+    title: 'Juz (Ajzaa)',
+    arabic: 'الجزء',
+    tag: '30 Parts',
+    points: {
+      elementary: [
+        'The Quran is split into 30 equal parts called Juz.',
+        'You can read one Juz a day to finish in a month.',
+        'Juz 30 (Juz Amma) is the part with the shortest Surahs.',
+      ],
+      middle: [
+        'The Quran is divided into 30 parts called Ajzaa.',
+        'One Juz a day completes the Quran in a month.',
+        'A Juz may begin in the middle of a Surah.',
+        'Juz Amma (Juz 30) contains 37 short Surahs.',
+      ],
+      high: [
+        'The Quran is divided into 30 equal parts called Ajzaa (singular: Juz).',
+        'Designed for ease — one Juz per day finishes the Quran in a month.',
+        'Division is purely for reading convenience — not by Surah boundaries.',
+        'A Juz may begin in the middle of a Surah.',
+        'Especially used in Ramadan to complete the Quran in 30 days.',
+      ],
+      adult: [
+        'The Quran is divided into 30 equal parts called Ajzaa.',
+        'Each Juz is roughly 20 pages of the Mushaf.',
+        'Division is by length, not by Surah — boundaries cross Surahs.',
+        'Used widely in Ramadan and in tarawih.',
+        'Juz 30 (Juz Amma) is named after its first word: عَمَّ.',
+      ],
+    },
+  },
+  {
+    id: 'ayah',
+    icon: '✨',
+    title: 'Ayah (Verse)',
+    arabic: 'الآية',
+    tag: '6,236 Verses',
+    points: {
+      elementary: [
+        'An Ayah is a verse of the Quran.',
+        'The word also means a sign from Allah.',
+        'There are 6,236 Ayat in the whole Quran.',
+      ],
+      middle: [
+        'Ayah literally means a sign or wonder.',
+        'Every verse of the Quran is a sign pointing to Allah.',
+        'The same word describes signs in nature: sun, stars, the human body.',
+      ],
+      high: [
+        'Ayah literally means a sign or a wonder — not just a verse.',
+        'Every Quran verse is called an Ayah because it points to Allah.',
+        'The same word describes signs in nature: the sun, stars, the human body.',
+        'Allah says: We will show them Our signs in the horizons (Fussilat 41:53).',
+        'The Quran and the natural world are both collections of Ayat.',
+      ],
+      adult: [
+        'Ayah literally means a sign or wonder; root: A-Y-Y.',
+        'Every verse of the Quran is an Ayah pointing to Allah.',
+        'The same root describes signs in nature.',
+        'Fussilat 41:53 — signs in the horizons and within ourselves.',
+        'Both the Quran and the natural world are collections of Ayat.',
+      ],
+    },
+  },
+  {
+    id: 'tawheed',
+    icon: '🌙',
+    title: 'Tawheed',
+    arabic: 'التوحيد',
+    tag: 'Core Message',
+    points: {
+      elementary: [
+        'Tawheed means Allah is One — only One.',
+        'There is no one like Him.',
+        'Surah Al-Ikhlas teaches us about Tawheed.',
+      ],
+      middle: [
+        'Tawheed is the central message of the Quran — the oneness of Allah.',
+        'Allah has no partners, no equals.',
+        'Surah Al-Ikhlas is its purest expression.',
+      ],
+      high: [
+        'Tawheed is the central message of the entire Quran.',
+        'Allah has no partners, no equals, no rivals.',
+        'Surah Al-Ikhlas (112) is its purest expression.',
+        'The Meccan Surahs build the case for Tawheed through reason.',
+        'Every Surah connects back to this foundational truth.',
+      ],
+      adult: [
+        'Tawheed is the absolute oneness of Allah — the central Quranic message.',
+        'Three traditional categories: Rububiyyah, Uluhiyyah, Asma wa Sifat.',
+        'Surah Al-Ikhlas (112) is its purest expression.',
+        'Meccan Surahs build Tawheed through reasoning and signs.',
+        'Every Surah connects back to this foundational truth.',
+      ],
+    },
+  },
+  {
+    id: 'tadabbur',
+    icon: '🤲',
+    title: 'Tadabbur',
+    arabic: 'التدبر',
+    tag: 'How to Read',
+    points: {
+      elementary: [
+        'Tadabbur means to think carefully about a Quran verse.',
+        'It’s like asking: what is Allah teaching me here?',
+        'You can do it with even one short verse.',
+      ],
+      middle: [
+        'Tadabbur means deep reflection on the Quran.',
+        'Allah commands it: A Book full of blessing — so they may reflect.',
+        'Not just reading, but pausing, asking, feeling, and applying.',
+      ],
+      high: [
+        'Tadabbur means deep reflection — pondering the Quran slowly.',
+        'Allah commands it (Sad 38:29).',
+        'Not just reading — but pausing, asking, feeling, applying.',
+        'The difference between reciting and being transformed.',
+        'Can be done anywhere — even with a single verse.',
+      ],
+      adult: [
+        'Tadabbur — deliberate, slow reflection on Quranic meaning.',
+        'Commanded in Sad 38:29 and Muhammad 47:24.',
+        'Distinct from tafsir (which is academic exegesis).',
+        'The transformation comes from sincere personal pondering.',
+        'Can be practiced with a single verse, in any state.',
+      ],
+    },
+  },
+  {
+    id: 'dhikr',
+    icon: '💛',
+    title: 'Dhikr',
+    arabic: 'الذكر',
+    tag: 'Reminder',
+    points: {
+      elementary: [
+        'Dhikr means remembering Allah.',
+        'You can say SubhanAllah, Alhamdulillah, Allahu Akbar.',
+        'It makes your heart calm.',
+      ],
+      middle: [
+        'The Quran calls itself a Dhikr — a reminder.',
+        'Allah promises to protect this Reminder (Al-Hijr 15:9).',
+        'Dhikr is also remembering Allah by word, thought, and deed.',
+      ],
+      high: [
+        'The Quran calls itself a Dhikr — a reminder — in many verses.',
+        'Allah says: We sent down the Reminder, and We are its guardian (15:9).',
+        'Dhikr also means remembering Allah in any form.',
+        'In the remembrance of Allah hearts find rest (Ar-Ra’d 13:28).',
+      ],
+      adult: [
+        'Dhikr — root D-K-R; remembrance, mention, reminder.',
+        'The Quran is the highest Dhikr (Al-Hijr 15:9).',
+        'Verbal, mental, and behavioral forms.',
+        'Ar-Ra’d 13:28: hearts find rest in remembrance of Allah.',
+        'Practiced with formulas (tasbih, tahmid, takbir) and reflection.',
+      ],
+    },
+  },
+  {
+    id: 'hidayah',
+    icon: '🌿',
+    title: 'Hidayah',
+    arabic: 'الهداية',
+    tag: 'Guidance',
+    points: {
+      elementary: [
+        'Hidayah means guidance from Allah.',
+        'We ask for it in Al-Fatiha every prayer.',
+        'Allah guides those who really want to be guided.',
+      ],
+      middle: [
+        'Hidayah is the central gift the Quran was sent to give.',
+        'We ask Allah for guidance 17 times every day in Salah.',
+        'The Quran guides to what is most upright (17:9).',
+      ],
+      high: [
+        'Hidayah means guidance — the gift the Quran came to give.',
+        'Al-Baqarah 2:2 — a guidance for the God-conscious.',
+        'We ask for it 17+ times daily in Al-Fatiha.',
+        'The Quran guides to what is most upright (17:9).',
+        'Hidayah is not forced — Allah guides those who seek sincerely.',
+      ],
+      adult: [
+        'Hidayah — guidance; from H-D-Y. Two types: showing the way (irshad) and inner guidance (tawfiq).',
+        'Al-Baqarah 2:2 — a guidance for the God-conscious.',
+        'Asked for 17+ times daily in Al-Fatiha.',
+        'Al-Isra 17:9 — the Quran guides to what is most upright.',
+        'Inner guidance is granted by Allah to sincere seekers.',
+      ],
+    },
+  },
+];

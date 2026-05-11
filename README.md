@@ -75,10 +75,20 @@ The platform is built on the **Engage & Empower** (E²) teaching philosophy:
 
 ```
 E2-EduHub/
-├── index.html        # Complete single-page application
+├── index.html        # E² EduHub single-page web app
+├── mobile/           # Quran Encyclopedia — React Native (Expo) app
+│   ├── App.js
+│   ├── src/
+│   └── README.md     # Run / build / deploy instructions
 ├── README.md         # This file
 └── LICENSE           # MIT License
 ```
+
+---
+
+## 📱 Quran Encyclopedia — Pathways Trial (mobile app)
+
+A React Native (Expo) companion app for schools — multi-age, multi-level Quran journey with full Juz Amma lessons. See [`mobile/README.md`](mobile/README.md) for run / build / deploy steps.
 
 ---
 
